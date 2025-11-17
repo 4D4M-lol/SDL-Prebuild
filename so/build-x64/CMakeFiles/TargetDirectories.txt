@@ -1,0 +1,12 @@
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/SDL3-shared.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/SDL3_test.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/SDL_uclibc.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/uninstall.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/package.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/package_source.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/edit_cache.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/rebuild_cache.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/list_install_components.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/install.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/install/local.dir
+/home/sulthan/Downloads/SDL3-3.3.2/build-x64/CMakeFiles/install/strip.dir
